@@ -4,13 +4,31 @@ Native iPhone companion app design for a fair-play Mobile Legends: Bang Bang dra
 
 ## Current Status
 
-This repository currently contains the approved product design and implementation plan. The app target is a SwiftUI iPhone app with:
+This repository now targets Expo/React Native so it can be developed from Windows and opened on an iPhone with Expo Go. The app includes:
 
 - Quick hero and item inputs.
 - Saved enemy comps.
-- Screenshot import with user-confirmed OCR.
+- Screenshot import, with OCR left as a later adapter for EAS dev builds or a cloud OCR service.
 - Draft, item, emblem, and battle spell recommendations.
 - Public/cached meta data from allowed sources such as official MLBB pages and permitted public statistics pages.
+
+## Run On iPhone
+
+Install Expo Go from the App Store, then run:
+
+```powershell
+npm install
+npm start
+```
+
+Scan the QR code with your iPhone camera or Expo Go. Keep your PC and iPhone on the same Wi-Fi network.
+
+## Development Checks
+
+```powershell
+npm test
+npm run typecheck
+```
 
 ## Fair-Play Boundary
 

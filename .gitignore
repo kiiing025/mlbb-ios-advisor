@@ -1,7 +1,7 @@
+.expo/
+node_modules/
+npm-debug.log*
+dist/
+web-build/
+coverage/
 .DS_Store
-DerivedData/
-*.xcuserstate
-*.xcworkspace/xcuserdata/
-*.xcodeproj/xcuserdata/
-*.xcodeproj/project.xcworkspace/xcuserdata/
-build/

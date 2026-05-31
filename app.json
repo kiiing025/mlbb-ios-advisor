@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "MLBB Advisor",
+    "slug": "mlbb-ios-advisor",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.kiiing025.mlbbadvisor",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Select MLBB screenshots so the app can help you confirm hero and item picks."
+      }
+    },
+    "android": {
+      "package": "com.kiiing025.mlbbadvisor"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
