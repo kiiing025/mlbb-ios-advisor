@@ -17,4 +17,19 @@ final class PersistenceTests: XCTestCase {
         XCTAssertEqual(decoded.enemyHeroIds, ["tigreal", "atlas"])
         XCTAssertEqual(decoded.threatTags, [.heavyCC, .physicalBurst])
     }
+
+    func testAppStoreCanApplySavedComp() {
+        let store = AppStore()
+        let comp = SavedComp(
+            id: UUID(uuidString: "22222222-2222-2222-2222-222222222222")!,
+            name: "Anti engage",
+            enemyHeroIds: ["tigreal", "atlas"],
+            threatTags: [.heavyCC]
+        )
+
+        store.apply(comp)
+
+        XCTAssertEqual(store.draft.enemyHeroIds, ["tigreal", "atlas"])
+        XCTAssertEqual(store.draft.threatTags, [.heavyCC])
+    }
 }
